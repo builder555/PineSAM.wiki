@@ -2,7 +2,5 @@
 
 Welcome to the PineSAM wiki!
 
-![Pinecil](https://wiki.pine64.org/images/9/91/Pinecil_GraphicGreenRISCV.png)
-
 
 
