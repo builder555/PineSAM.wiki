@@ -7,6 +7,13 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 * Current PineSAM version number is next to the Github Cat in the top corner of the screen.
 * Clicking on the waving cat links to the main Github PineSAM webpage.
 * Colors will work in Light or Dark view.
+* Show Hints: toggles on/off to display scrolling text messages from Pinecil and PineSAM messages
+* Save changes to flash: toggle this on if you wish to save the settings on the pinecil so they persist on reboot.
+   1. toggle it on
+   2. change all desired settings
+   3. once complete, toggle it back off.
+   4. if using the work hud view, best to leave this off
+
 
 ##  II. Main work view
 * This is a HUD window designed as an all-in-one single view that can be used during soldering.
