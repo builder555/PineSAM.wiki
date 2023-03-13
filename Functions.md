@@ -1,7 +1,3 @@
-
-![PineSAM_logo-A017A5](https://user-images.githubusercontent.com/97197236/224700656-ae47c86a-684f-42a1-bfc4-9b55ea8320a0.png)
-
-
 PineSAM is a BLE app to control the Pinecil V2 through a browser.
 
 # Components
