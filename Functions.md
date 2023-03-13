@@ -9,6 +9,8 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 * Power Bar: this bar shows the Input Voltage, the Current Watts Pinecil is drawing, and the Peak Watts used during the session. 
 
 ## Settings Categories
-* Settings are grouped into the same categories as seen on Pinecil per Ralim's IronOS firmware.
+* Main settings are grouped in the same way as on the Pinecil per Ralim's IronOS firmware.
 * Categories can be collapsed to reduce screen clutter for less used options.
-* Numbers can be changed but moving the slider or simply typing on the box next to the slider
+* Setting numbers can be changed by moving the slider or simply typing on the box next to the slider
+* Text options are in drop-down menus
+* Some items are a toggle, these are similar to the check box choices on the pinecil
