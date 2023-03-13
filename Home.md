@@ -2,5 +2,7 @@
 
 Welcome to the PineSAM wiki!
 
+See the categories on the **right **for more information.
+
 
 
