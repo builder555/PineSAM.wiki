@@ -6,9 +6,11 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 * Click on PineSAM logo to reveal the unique BLE name of your Pinecil.
 * Current PineSAM version number is next to the Github Cat in the top corner of the screen.
 * Clicking on the waving cat links to the main Github PineSAM webpage.
+* Colors will work in Light or Dark view.
 
 ##  Main work view
-* This is a HUD which allows a single work view during soldering to control heating.
+* This is a HUD window which is designed as an all-in-one single view that can be used during soldering to control heating.
+* It is designed to be completely viewable if using a Phone screen also.
 * In this view one can control heating with buttons and view important stats, i.e., live temperature.
 * Presets buttons: two presets below the live temperature can be customized and saved on the fly (a feature not available inside Pinecil).
 * Power Bar: this bar shows the Input Voltage, the Current Watts Pinecil is drawing, and the Peak Watts used during the session. 
