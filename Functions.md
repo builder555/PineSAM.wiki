@@ -19,7 +19,12 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 * This is a HUD window designed as an all-in-one single view that can be used during soldering.
 * It is designed to be completely viewable if using a Phone screen also.
 * In this view one can control set temperature with buttons and view important stats, i.e., live temperature.
-* Presets buttons: two presets below the live temperature can be customized and saved on the fly (a feature not available inside Pinecil).
+* Preset buttons:
+ 1. allows quick change of user defined, commonly used temperatures
+ 2. two presets below the live temperature can be customized and saved on the fly (a feature not available inside Pinecil).
+ 3. Set the temperature desired with the [-][+] buttons
+ 4. then long hold the Preset you want to save to, when the confirmation box opens, click ok, it will save what was last in the Set °C.
+
 * Power Bar: this bar shows the Input Voltage, the Current Watts Pinecil is drawing, and the Peak Watts used during the session.
 * It is best to have the "save to flash" toggle Off while using the Work HUD view to save on pinecil flash cycles.
 
