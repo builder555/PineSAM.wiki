@@ -4,8 +4,5 @@ Welcome to the PineSAM wiki!
 
 See the categories on the **right** for more information.
 
-<br>
-
-![Your Repository's Stats](https://github-readme-stats.vercel.app/api?username=builder555&show_icons=true)
 
 
