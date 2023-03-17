@@ -2,7 +2,7 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 
 # Components
 
-
+## Work HUD view
 <img src="https://user-images.githubusercontent.com/97197236/225712539-b70a76fe-f50d-4c1b-ae3f-2fc755d374b7.png" width="600">
 
 
