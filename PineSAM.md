@@ -6,7 +6,7 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 <img src="https://user-images.githubusercontent.com/97197236/225712539-b70a76fe-f50d-4c1b-ae3f-2fc755d374b7.png" width="600">
 
 
-## I. PineSAM Unique
+## I. PineSAM Unique Features
 * Click on PineSAM logo to reveal the unique BLE name of your Pinecil.
 * Current PineSAM version number is next to the Github Cat in the top corner of the screen.
 * Clicking on the waving cat links to the main Github PineSAM webpage.
