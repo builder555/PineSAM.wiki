@@ -9,14 +9,14 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 1. Colors will work in Light or Dark view.
 
 ### Save Changes to Flash
-* In Work HUD, leave _Save to Flash_ **OFF** (not needed and preserves flash cycles)
-* Toggle this On ''only if'' you wish to save the settings on the Pinecil so they persist on reboot.
+* In Work HUD view, leave _Save to Flash_ **OFF** (not needed and preserves flash cycles).
+* Toggle this On ''only'' before changing settings on the Pinecil so they persist on reboot.
 
 * Change Settings:
- 1. toggle save to flash on (grey is off)
+ 1. toggle Save to Flash **On** (grey is off)
  2. change all desired settings
  3. once complete, toggle it back off.
- 4. if using the work hud view, best to leave this off
+ 4. if using the work hud view, best to leave this off since one changes the +/- buttons often while soldering and no reason to constantly flash to pinecil for each temperature change.
 
 ##  II. Work HUD View
 
