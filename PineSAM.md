@@ -34,7 +34,7 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
  2. Preset buttons can be customized and saved instantly to desired temperature.
  3. Presets are saved to the html file where the python script is running and will persist if one uses the same PC again.
 
-Steps
+Steps:
  1. Set the temperature desired with the [-][+] buttons
  2. then long hold the Preset 1/2 you want to save to, click ok on the confirmation box, it will save what was last in the Set °C.
 
