@@ -25,7 +25,7 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 
 
 
-##  II. Main work view
+##  II. Main Work HUD
 * This is a HUD window designed as an all-in-one single view that can be used during soldering.
 * It is designed to be completely viewable if using a Phone screen also.
 * In this view one can control set temperature with buttons and view important stats, i.e., live temperature.
