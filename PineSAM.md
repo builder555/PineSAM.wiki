@@ -6,6 +6,7 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 1. Current PineSAM version number is next to the Github Cat in the top corner of the screen.
 1. Clicking on the waving cat links to the main Github PineSAM webpage.
 1. Show Hints: toggles on/off to display help hints from Pinecil and PineSAM messages
+1. Temperature automatically adjusts based on °C or °F setting.
 1. Colors will work in Light or Dark view.
 
 ### Save Changes to Flash
