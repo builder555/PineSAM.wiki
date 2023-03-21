@@ -30,10 +30,11 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 5. Power Bar: bottom bar shows the Input Voltage, the Current Watts pinecil is drawing, and the Peak Watts used during the session.
 
 ### Preset buttons 
- 1. Exclusive feature of PineSAM that allows quick change of user defined, commonly used temperatures
- 2. two presets below the live temperature can be customized and saved on the fly (a feature not available inside Pinecil).
+ 1. Allows quick change of user customizable temperatures (exclusive to PineSAM and not available on Pinecil iron directly).
+ 2. Two preset buttons can be customized and saved on the fly to desired temperature.
  3. Set the temperature desired with the [-][+] buttons
  4. then long hold the Preset you want to save to, when the confirmation box opens, click ok, it will save what was last in the Set °C.
+ 5. Presets are saved to the html file where the python script is running and will persist if one uses the same PC again.
 
 ## III. Settings Categories
 * Main settings are grouped in the same way as on the Pinecil per Ralim's IronOS firmware.
