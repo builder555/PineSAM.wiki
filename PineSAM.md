@@ -9,7 +9,7 @@ PineSAM is a BLE app to control the Pinecil V2 through a browser.
 1. Colors will work in Light or Dark view.
 
 ### Save Changes to Flash
-* In Work HUD, leave "Save to Pinecil" **OFF **(not needed and preserves flash cycles)
+* In Work HUD, leave "Save to Pinecil" **OFF** (not needed and preserves flash cycles)
 * Toggle this On ''only if'' you wish to save the settings on the Pinecil so they persist on reboot.
 
 * Change Settings:
