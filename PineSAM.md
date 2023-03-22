@@ -9,6 +9,7 @@ PineSAM is a Bluetooth BLE app to control the Pinecil V2 through a browser.
 1. Show Hints: toggles on/off to display help messages from Pinecil and PineSAM.
 1. Temperature automatically adjusts based on °C or °F setting.
 1. Colors are designed to work in Light or Dark view mode on PC and Phone Browsers.
+1. Thermostat icon changes into 100 different color hues as the live temperature changes.
 
 ### Save Changes to Flash
 * In Work HUD view, leave _Save to Flash_ **OFF** (not needed and preserves flash cycles).
@@ -25,10 +26,10 @@ PineSAM is a Bluetooth BLE app to control the Pinecil V2 through a browser.
 <img src="https://user-images.githubusercontent.com/97197236/226766444-dbbdfd41-b10b-460f-afd5-f1fd2909022d.png" width="450" align="right" style="float:left">
 
 1. This is a HUD window designed as an all-in-one single view that can be used during soldering.
-2. Phone: designed to be completely viewable on vertical screen.
-3. In this view one can control Set temperature with buttons +/- and view important stats, e.g., live temperature.
-4. It is best to have the "save to flash" toggle **Off ** while using the Work HUD to save on pinecil flash cycles since one might be frequently changing the temperature with the +/- buttons on screen.
-5. Power Bar: bottom bar shows the Input Voltage, the Current Watts pinecil is drawing, and the Peak Watts used during the session.
+1. Phone: designed to be completely viewable on vertical screen.
+1. In this view one can control Set temperature with buttons +/- and view important stats, e.g., live temperature.
+1. It is best to have the "save to flash" toggle **Off ** while using the Work HUD to save on pinecil flash cycles since one might be frequently changing the temperature with the +/- buttons on screen.
+1. Power Bar: bottom bar shows the Input Voltage, the Current Watts pinecil is drawing, and the Peak Watts used during the session.
 
 ### Preset buttons 
  1. Allows quick change of user customizable temperatures (exclusive to PineSAM and not available on Pinecil iron directly).
