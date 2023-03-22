@@ -39,8 +39,12 @@ PineSAM is a Bluetooth BLE app to control the Pinecil V2 through a browser.
 Steps:
  1. Set the temperature desired with the [-][+] buttons
  2. then long hold the Preset 1/2 you want to save to, click ok on the confirmation box, it will save what was last in the Set °C.
+<br clear="both">
 
 ## III. Settings Categories
+
+<img src="https://user-images.githubusercontent.com/97197236/226768985-55bc838b-249f-4f6d-a689-8c5df61b75b8.png" width="350" align="right" style="float:left">
+
 * Main settings are grouped in the same way as on the Pinecil per Ralim's IronOS firmware.
 * Categories can be collapsed to reduce screen clutter for less used options.
 * Setting numbers can be changed by moving the slider or simply typing on the box next to the slider
