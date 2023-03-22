@@ -46,11 +46,11 @@ Steps:
 
 <img src="https://user-images.githubusercontent.com/97197236/226770828-7bbdb0ec-20ac-444d-be57-a5b27e3e075f.png"  width="500" align="right" style="float:left">
 
-* Main settings are grouped in the same way as on the Pinecil per Ralim's IronOS firmware.
-* Categories can be collapsed to reduce screen clutter for less used options.
-* Setting numbers can be changed by moving the slider or simply typing on the box next to the slider
-* Text options are in drop-down menus
-* Some items are a toggle, these are similar to the check box choices on the pinecil
+* For familiarity, Settings are grouped in a similar way as seen on Pinecil (and as organized in Ralim's IronOS firmware).
+* Categories can be clicked to collapse and reduce screen clutter.
+* Setting numbers can be changed two ways: moving the slider or simply typing on the box next to the slider.
+* Drop-down menus are used for clarity of text choices.
+* Toggle choices are used for all check box items ☑ seen on the pinecil.
 <br clear="both" >
 
 <details>
