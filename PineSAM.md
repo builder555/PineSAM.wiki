@@ -13,7 +13,7 @@ PineSAM is a Bluetooth BLE app to control the Pinecil V2 through a browser.
 
 ### Save Changes to Flash
 * In Work HUD view, leave _Save to Flash_ **OFF** (not needed and preserves flash cycles).
-* Toggle this On ''only'' before changing settings on the Pinecil so they persist on reboot.
+* Toggle this on ''only'' before changing settings on the Pinecil so they persist on reboot.
 
 * Steps to Change Settings:
  1. toggle on the _Save to Flash_ (grey is off)
