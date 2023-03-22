@@ -65,4 +65,9 @@ Steps:
 </details>
 <br clear="right"/>
 
+### Debug Categories
+* Debug is a special category in Pinecil that is usually hidden.
+* On Pinecil, the Debug menu is accesed by Long hold [-] and then using the [+] to scroll through the values ([see here](https://ralim.github.io/IronOS/DebugMenu/)).
+* PineSAM currently displays the raw values as sent by the Pinecil over BLE.
+* Not all values are available yet, e.g., PD Debug values.
 
