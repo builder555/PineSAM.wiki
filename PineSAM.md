@@ -44,12 +44,25 @@ Steps:
 
 ## III. Settings Categories
 
-<img src="https://user-images.githubusercontent.com/97197236/226768985-55bc838b-249f-4f6d-a689-8c5df61b75b8.png" width="350" align="right" style="float:left">
+<img src="https://user-images.githubusercontent.com/97197236/226768985-55bc838b-249f-4f6d-a689-8c5df61b75b8.png" width="250" align="right" style="float:left">
 
 * Main settings are grouped in the same way as on the Pinecil per Ralim's IronOS firmware.
 * Categories can be collapsed to reduce screen clutter for less used options.
 * Setting numbers can be changed by moving the slider or simply typing on the box next to the slider
 * Text options are in drop-down menus
 * Some items are a toggle, these are similar to the check box choices on the pinecil
+<br clear="both" >
+
+<details>
+  <summary>
+    
+#### Full settings view
+
+  </summary>
+
+<img src="https://github.com/builder555/PineSAM/blob/master/images/full_settings.png" width="900"> 
+
+</details>
+<br clear="right"/>
 
 
