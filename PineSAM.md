@@ -72,6 +72,6 @@ Steps:
 * Not all values are available yet, e.g., PD Debug values can only be seen on Pinecil.
 
 ### Terminal Script
-* the python script that runs the backend server inside the terminal (e.g. powershell)
+* the python script that runs the backend server inside a terminal (e.g. powershell)
 * It has useful information for devs and for troubleshooting.
 * BLE MAC address of the pinecil is on line "Found pinecil at" C4:xx:xx:xx:xx:xx
