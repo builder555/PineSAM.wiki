@@ -44,7 +44,7 @@ Steps:
 
 ## III. Settings Categories
 
-<img src="https://user-images.githubusercontent.com/97197236/226770828-7bbdb0ec-20ac-444d-be57-a5b27e3e075f.png"  width="500" align="right" style="float:left">
+<img src="https://user-images.githubusercontent.com/97197236/226770828-7bbdb0ec-20ac-444d-be57-a5b27e3e075f.png"  width="550" align="right" style="float:left">
 
 * For familiarity, Settings are grouped in a similar way as seen on Pinecil (and as organized in Ralim's IronOS firmware).
 * Categories can be clicked to collapse and reduce screen clutter.
