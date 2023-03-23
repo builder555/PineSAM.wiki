@@ -28,7 +28,7 @@ Steps to Change Settings:
 1. This is a HUD window designed as an all-in-one single view that can be used during soldering.
 1. Phone: designed to be completely viewable on vertical screen.
 1. In this view one can control Set temperature with buttons +/- and view important stats, e.g., live temperature.
-1. Power Bar: bottom bar shows the _input voltage_, the _current estimated watts_ pinecil is drawing, and the _peak watts_ hit during the session.
+1. Power Bar: bottom bar shows the _input voltage_, the _current estimated watts_ pinecil is drawing, and the highest _peak watt_ hit during the session.
 1. It is best to leave _save to flash_ toggle **Off** while using the Work HUD to save on pinecil flash cycles as the PineSAM buttons are used often during a soldering session.
 
 ### Preset buttons 
