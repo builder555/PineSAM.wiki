@@ -12,14 +12,14 @@ PineSAM is a Bluetooth BLE app to control the Pinecil V2 through a browser.
 1. Thermostat icon changes into 100 different color hues as the live temperature changes.
 
 ### Save Changes to Flash
-* In Work HUD view, leave _Save to Flash_ **OFF** (not needed and preserves flash cycles).
+* In Work HUD view, leave _Save to Flash_ OFF (not needed and preserves flash cycles).
 * Toggle this on ''only'' before changing settings on the Pinecil so they persist on reboot.
 
 Steps to Change Settings:
  1. toggle on the _Save to Flash_ (grey is off)
  2. change all desired settings
  3. once complete, toggle it off.
- 4. if using the Work HUD view, it is best to leave this _off_. The +/- buttons on PineSAM are pressed often while soldering and no reason to constantly flash to pinecil for each temperature change.
+ 4. if using the Work HUD view, it is best to leave this _off_. No reason to constantly flash to pinecil for each temperature change.
 
 ##  II. Work HUD View
 
@@ -28,8 +28,9 @@ Steps to Change Settings:
 1. This is a HUD window designed as an all-in-one single view that can be used during soldering.
 1. Phone: designed to be completely viewable on vertical screen.
 1. In this view one can control Set temperature with buttons +/- and view important stats, e.g., live temperature.
-1. It is best to have the "save to flash" toggle **Off ** while using the Work HUD to save on pinecil flash cycles since one might be frequently changing the temperature with the +/- buttons on screen.
 1. Power Bar: bottom bar shows the Input Voltage, the Current Watts pinecil is drawing, and the Peak Watts used during the session.
+1. It is best to leave _save to flash_ toggle **Off** while using the Work HUD to save on pinecil flash cycles since one might be frequently changing the temperature with the PineSAM buttons.
+
 
 ### Preset buttons 
  1. Allows quick change of user customizable temperatures (exclusive to PineSAM and not available on Pinecil iron directly).
