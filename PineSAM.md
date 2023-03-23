@@ -38,7 +38,7 @@ Steps to Change Settings:
 
 Steps:
  1. set the number desired with the PineSAM [-][+] buttons.
- 2. then long hold the Preset 1/2 you want to save to, click OK on the confirmation box.
+ 2. then long hold the Preset 1/2 you want to save to, click **OK** on the confirmation box.
  3. it will save what is currently shown in the Set °C at the top.
 <br clear="both">
 
