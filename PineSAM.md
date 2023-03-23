@@ -19,7 +19,7 @@ Steps to Change Settings:
  1. toggle on the _Save to Flash_ (grey is off)
  2. change all desired settings
  3. once complete, toggle it off.
- 4. if using the work hud view, it is best to leave this _off_. One changes the +/- buttons often while soldering and no reason to constantly flash to pinecil for each temperature change.
+ 4. if using the Work HUD view, it is best to leave this _off_. The +/- buttons on PineSAM are pressed often while soldering and no reason to constantly flash to pinecil for each temperature change.
 
 ##  II. Work HUD View
 
