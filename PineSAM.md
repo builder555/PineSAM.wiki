@@ -29,8 +29,7 @@ Steps to Change Settings:
 1. Phone: designed to be completely viewable on vertical screen.
 1. In this view one can control Set temperature with buttons +/- and view important stats, e.g., live temperature.
 1. Power Bar: bottom bar shows the Input Voltage, the Current Watts pinecil is drawing, and the Peak Watts used during the session.
-1. It is best to leave _save to flash_ toggle **Off** while using the Work HUD to save on pinecil flash cycles since one might be frequently changing the temperature with the PineSAM buttons.
-
+1. It is best to leave _save to flash_ toggle **Off** while using the Work HUD to save on pinecil flash cycles as the PineSAM buttons are used often during a soldering session.
 
 ### Preset buttons 
  1. Allows quick change of user customizable temperatures (exclusive to PineSAM and not available on Pinecil iron directly).
