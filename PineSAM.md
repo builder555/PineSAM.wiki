@@ -2,9 +2,13 @@ PineSAM is a Bluetooth BLE app to control the Pinecil V2 through a browser.
 
 ## I. PineSAM Usage
 
+1. PineSAM user interface runs in any browser.
+   1. On Windows/MacOS, http://localhost:8080/  opens in your browser automatically.   
+   1. Some Linux distros may need http://localhost:8080/ opened manually.
+1. The backend is a python script that runs in a terminal window that you could minimize.
 1. Click on PineSAM logo to reveal the unique BLE name of your Pinecil.
-1. Update available notice appears under the PineSAM logo if a new release is available for download.
-1. PineSAM version number is next to the Github Cat in the top right of the screen.
+1. Update available notice appears under the PineSAM logo when a new release is available.
+1. Version number is next to the Github Cat in the top right of the screen.
 1. Clicking on the waving cat links to the main Github PineSAM repo.
 1. Show Hints: toggles on/off to display help messages from Pinecil and PineSAM.
 1. Temperature automatically adjusts based on °C or °F setting.
