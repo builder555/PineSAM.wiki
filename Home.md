@@ -27,7 +27,7 @@ Steps to Change Settings:
 
 ##  II. Work HUD View
 
-<img src="https://github.com/River-Mochi/PineSAM/blob/dev/images/workHUD-detailed.png" width="475" align="right" style="float:left">
+<img src="https://github.com/builder555/PineSAM/master/docs/images/workHUD-detailed.png" width="475" align="right" style="float:left">
 
 1. This is a HUD window designed as an all-in-one single view that can be used during soldering.
 1. Phone: designed to be completely viewable on vertical screen.
