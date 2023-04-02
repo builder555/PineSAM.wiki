@@ -1,6 +1,6 @@
 PineSAM is a Bluetooth BLE app to control the Pinecil V2 through a browser.
 
-## I. PineSAM Usage
+## PineSAM Usage
 
 1. PineSAM user interface runs in any browser.
    1. On Windows/MacOS, http://localhost:8080/  opens in your browser automatically.   
@@ -25,7 +25,7 @@ Steps to Change Settings:
  3. once complete, toggle it off.
  4. if using the Work HUD view, it is best to leave this _off_. No reason to constantly flash to pinecil for each temperature change (don't worry Pinecil  still changes temperature, it's just not permanently flashed and set).
 
-##  II. Work HUD View
+##  Work HUD View
 
 <img src="https://github.com/River-Mochi/PineSAM/blob/dev/docs/assets/img/workHUD-detailed.png" width="475" align="right" style="float:left">
 
@@ -46,7 +46,7 @@ Steps:
  3. it will save what is currently shown in the Set °C at the top.
 <br clear="both">
 
-## III. Settings Categories
+## Settings Categories
 
 <img src="https://github.com/River-Mochi/PineSAM/blob/dev/docs/assets/img/categories.png"  width="700" align="right" style="float:left">
 
@@ -75,7 +75,7 @@ Steps:
 * PineSAM currently displays the raw values as sent by the Pinecil and does no change to the values; therefore, these may not match exactly what you see on the Pinecil Debug screen.
 * Not all values are available yet, e.g., PD Debug values can only be seen on Pinecil.
 
-## IV. Terminal Script
+## Terminal Script
 * a python script runs the backend server inside a terminal (e.g. powershell)
 * Terminal messages contain useful information for devs and troubleshooting.
 * BLE MAC address of the pinecil for example is on line "Found pinecil at" C4:xx:xx:xx:xx:xx
