@@ -46,6 +46,11 @@ Steps:
  3. it will save what is currently shown in the Set °C at the top.
 <br clear="both">
 
+## Graph View
+* In a PC, the browser needs to be wide enough to display the Graph.
+* In a phone, vertical position shows the work hud; flipping it horizontally automatically changes to graph view.
+* The graph part of PineSAM is a work-in-progress due to popular demmand and takes inspiration from Joric's [browser APi](https://github.com/joric/pinecil).
+
 ## Settings Categories
 
 <img src="https://github.com/River-Mochi/PineSAM/blob/dev/docs/img/categories.png"  width="700" align="right" style="float:left">
