@@ -27,7 +27,7 @@ Steps to change settings on pinecil:
 
 ##  Work HUD View
 
-<img src="https://github.com/builder555/PineSAM/blob/master/docs/assets/img/workHUD-detailed.png" width="475" align="right" style="float:left">
+<img src="https://github.com/builder555/PineSAM/blob/master/docs/img/workHUD-detailed.png" width="475" align="right" style="float:left">
 
 1. This is a HUD window designed as an all-in-one single view that can be used during soldering.
 1. Phone: designed to be completely viewable on vertical screen.
